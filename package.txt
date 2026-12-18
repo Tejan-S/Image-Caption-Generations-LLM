@@ -1,0 +1,9 @@
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+
+to start LLM
+fisrt download https://ollama.com/download
+
+1. ollama pull llama2
+2. ollama run llama2
+3. ollama pull llama2:7b
+
