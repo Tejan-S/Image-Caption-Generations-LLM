@@ -24,21 +24,21 @@ A Python web application that generates human-like captions for images using the
 ### Home Page: Image Captioning & Q&A
 Upload an image, click **Generate Description** to get its caption, and view the conversation in Chat History.
 
-<img src="screenshots/home-page.png" width="700" alt="Home Page" />
+<img width="1596" height="677" alt="Screenshot 2026-12-20 184404" src="https://github.com/user-attachments/assets/4f400ba5-36e4-4e05-945f-781dca1d377c" />
 
 <br><br>
 
 ### Image Enhancer
 Upload an image and click **Enhance Image** to improve its quality.
 
-<img src="screenshots/image-enhancer.png" width="500" alt="Image Enhancer" />
+<img width="880" height="558" alt="Screenshot 2026-12-20 184345" src="https://github.com/user-attachments/assets/c5713f4e-c48c-4a22-925f-06b9a811f323" />
 
 <br><br>
 
 ### AI Chatbot
 Choose a model (LLaMA 2 7B) and chat with the AI by typing a message.
 
-<img src="screenshots/ai-chatbot.png" width="700" alt="AI Chatbot" />
+<img width="1055" height="487" alt="Screenshot 2026-12-20 184321" src="https://github.com/user-attachments/assets/d150bd5b-0cd3-4152-aa2e-23715abe3ee8" />
 
 ---
 
