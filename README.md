@@ -40,7 +40,18 @@ Choose a model (LLaMA 2 7B) and chat with the AI by typing a message.
 
 <img width="1055" height="487" alt="Screenshot 2026-12-20 184321" src="https://github.com/user-attachments/assets/d150bd5b-0cd3-4152-aa2e-23715abe3ee8" />
 
----
+<br><br>
+
+### Image Captioning & Visual Q&A
+Upload an image to get a caption, then ask questions about it. Here the model describes the photo as "two kittens sitting on a slide in a playground" and answers questions about the colour, count and background.
+<img width="1919" height="1079" alt="Screenshot 2025-05-19 231915" src="https://github.com/user-attachments/assets/29f501d3-25dc-4f39-a247-203b40c8558e" />
+
+<br><br>
+
+### AI Chatbot: LLaMA 2 (7B)
+Chat with a locally running LLM and choose the model from the dropdown. Here the model replies to a greeting and answers a general question.
+
+<img width="1919" height="1079" alt="Screenshot 2025-05-19 231026" src="https://github.com/user-attachments/assets/07cf108c-6de1-419e-987c-a29c503fbc75" />
 
 ## 🧠 How It Works
 
