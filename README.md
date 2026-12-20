@@ -32,17 +32,17 @@ This project combines **computer vision**, which understands the image, with a *
 <table>
   <tr>
     <td align="center">
-      <img src="screenshots/sample-1.png" width="350" alt="Sample 1" /><br>
+      <img width="1055" height="487" alt="Screenshot 2026-12-20 184321" src="https://github.com/user-attachments/assets/a59ec4fc-e521-466e-a0ca-67bcf4f5ab2e" />
       <b>Caption:</b> (write the generated caption here)
     </td>
     <td align="center">
-      <img src="screenshots/sample-2.png" width="350" alt="Sample 2" /><br>
+      <img width="880" height="558" alt="Screenshot 2026-12-20 184345" src="https://github.com/user-attachments/assets/9a1d7d90-d278-4e05-9e91-39577754c742" />
       <b>Caption:</b> (write the generated caption here)
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="screenshots/sample-3.png" width="350" alt="Sample 3" /><br>
+     <img width="1596" height="677" alt="Screenshot 2026-12-20 184404" src="https://github.com/user-attachments/assets/1a70f040-4df9-4dfd-ba13-f7592fe3e772" />
       <b>Caption:</b> (write the generated caption here)
     </td>
     <td></td>
