@@ -33,7 +33,7 @@ This project combines **computer vision**, which understands the image, with a *
   <tr>
     <td align="center">
       <img width="1055" height="487" alt="Screenshot 2026-12-20 184321" src="https://github.com/user-attachments/assets/a59ec4fc-e521-466e-a0ca-67bcf4f5ab2e" />
-      <b>Caption:</b> (write the generated caption here)
+      <b>Caption:Choose a model (such as LLaMA 2 7B) and chat with the AI by typing a message.</b> 
     </td>
     <td align="center">
       <img width="880" height="558" alt="Screenshot 2026-12-20 184345" src="https://github.com/user-attachments/assets/9a1d7d90-d278-4e05-9e91-39577754c742" />
